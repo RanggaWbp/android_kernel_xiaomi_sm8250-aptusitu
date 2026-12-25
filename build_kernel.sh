@@ -191,6 +191,9 @@ echo "[*] AnyKernel3 adjusted successfully."
 bash "$(dirname "$0")/patch_ak3.sh" "anykernel/anykernel.sh"
 echo "==========================================="
 
+# cas防触摸符号冲突
+scripts/config --file out/.config -d TOUCHSCREEN_FTS -d TOUCHSCREEN_FTS_FOD
+
 # ==========================================
 # Modular Build Function
 # ==========================================
